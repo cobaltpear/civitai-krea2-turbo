@@ -1,5 +1,7 @@
 # Krea 2 Turbo Universal — RunPod Serverless worker
 
+> **New workers: use [cobaltpear/civitai-krea2](https://github.com/cobaltpear/civitai-krea2)** — it takes Krea 2 Turbo models too. A worker you already made from this repo keeps building and running as it is.
+
 A ready-to-build [RunPod Serverless](https://runpod.io?ref=qpguwapm) worker for **any [Krea 2 Turbo](https://huggingface.co/Comfy-Org/Krea-2) model on Civitai or Hugging Face** — Krea 2 Turbo fine-tunes. For Krea 2 models use [cobaltpear/civitai-krea2](https://github.com/cobaltpear/civitai-krea2). You paste the model's Civitai or Hugging Face link into the `Dockerfile`; the build downloads that model and bakes it into the image. Based on the official [`runpod/worker-comfyui`](https://github.com/runpod-workers/worker-comfyui).
 
 > Some Civitai models are 18+. You download them with your own Civitai account and are responsible for following each model's license.
